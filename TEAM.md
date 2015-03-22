@@ -5,5 +5,21 @@
 <li>Tamar Eliyahu</li>
 <li>Assaf Babani</li>
 <li>Ofir Cohen</li>
-
 </ul>
+
+
+<p><h2>Customer</p></h2>
+Oriya Eliyahu tamar's sister, 16 years old.
+she want to learn cook but having trouble when she read recipes.
+
+<p><h2>Potential clients:</h2></p>
+people that want cook easily.
+companies that want marketing their products.
+
+<p><h2>Methods of communication:</h2></p>
+
+<p><h2>Team values:</h2></p>
+responsibility.
+value to the community.
+Collaborating, supporting and respecting one another.
+Developing a highly motivated, valued.
