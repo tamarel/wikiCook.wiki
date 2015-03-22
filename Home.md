@@ -17,9 +17,9 @@ Our vision is to bring people that wants to cook easily as possible and to help 
 <ul>
 <li><a href="https://gitter.im/tamarel/wikiCook">Team</a></li>
 <li><a href="https://gitter.im/tamarel/wikiCook">Chat</a></li>
-<li><a href="https://gitter.im/tamarel/wikiCook">Inception</a></li>
-<li><a href="https://gitter.im/tamarel/wikiCook">Development</a></li>
-<li><a href="https://gitter.im/tamarel/wikiCook">User Manual</a></li>
+<li><a href="https://github.com/tamarel/wikiCook/wiki/Inception">Inception</a></li>
+<li><a href="https://github.com/tamarel/wikiCook/wiki/Development">Development</a></li>
+<li><a href="https://github.com/tamarel/wikiCook/wiki/User Manual">User Manual</a></li>
 </ul>
 
 
