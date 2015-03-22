@@ -24,3 +24,8 @@ companies that want marketing their products.
 <li>Developing a highly motivated, valued.</li>
 </ul>
 <p><h2>Methods of communication:</h2></p>
+<ul>
+<li>Chat</li>
+<li>Meetings at least once a week</li>
+<li>group in Whatsup application</li>
+</ul>
