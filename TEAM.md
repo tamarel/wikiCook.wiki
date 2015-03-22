@@ -27,5 +27,5 @@ companies that want marketing their products.
 <ul>
 <li>Chat</li>
 <li>Meetings at least once a week</li>
-<li>group in Whatsup application</li>
+<li>group in Whatsapp application</li>
 </ul>
