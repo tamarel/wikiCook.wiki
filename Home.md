@@ -25,8 +25,8 @@ Our vision is to bring people that wants to cook easily as possible and to help 
 
 <h2>Documents:</h2>
 <ul>
-<li>[pres.] (https://www.dropbox.com/s/46oob3z05ej6cdd/wikiCook.pptx?dl=0)</li>
- <li>[doc] (https://www.dropbox.com/s/a2ntw43njvhx9te/SOW.docx?dl=0)</li>
+<li><a href="https://www.dropbox.com/s/46oob3z05ej6cdd/wikiCook.pptx?dl=0">presentation</a></li>
+<li><a href="https://www.dropbox.com/s/a2ntw43njvhx9te/SOW.docx?dl=0">SOW</a></li>
 </ul>
 <h2>Developing Stages:</h2>
 
