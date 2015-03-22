@@ -9,3 +9,6 @@ This project is done as a part of the software engineering course at the Azrieli
 
 Our goal is to help wikiCook's users to cook simply and easily, step by step.
 Using our project's site, the user connect to wikiCook and he can upload recipes, read recipes ,watch in instructional video , the unique of service is our simulator that guide step by step about the relevant recipe.
+guest users can watch simulator  and read recipes.
+
+Our vision is to bring people that wants to cook easily as possible and to help them be more organize during the recipe. 
