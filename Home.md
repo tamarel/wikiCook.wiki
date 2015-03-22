@@ -14,6 +14,14 @@ guest users can watch simulator  and read recipes.
 Our vision is to bring people that wants to cook easily as possible and to help them be more organize during the recipe. 
 
 <h2>Relevat Pages:</h2>
+<ul>
+<li><a href="https://gitter.im/tamarel/wikiCook">Team</a></li>
+<li><a href="https://gitter.im/tamarel/wikiCook">Chat</a></li>
+<li>pears</li>
+</ul>
 
-<p> <a href="https://gitter.im/tamarel/wikiCook">CHAT</a>).</p>
 
+<h2>Documents:</h2>
+<h2>Developing Stages:</h2>
+
+<h2>Description of the project's customer:</h2>
