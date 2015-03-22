@@ -1,6 +1,6 @@
 <h1>Project name: wikiCook</h1>
-<p> <a href="http://upng.co.il/uploads/4eb14c5367129ee22e74c863b7b7aaa3.png"></a>.</p>
-
+<p>
+![](http://upng.co.il/uploads/4eb14c5367129ee22e74c863b7b7aaa3.png)
  </p>
 
 
