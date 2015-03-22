@@ -17,7 +17,9 @@ Our vision is to bring people that wants to cook easily as possible and to help 
 <ul>
 <li><a href="https://gitter.im/tamarel/wikiCook">Team</a></li>
 <li><a href="https://gitter.im/tamarel/wikiCook">Chat</a></li>
-<li>pears</li>
+<li><a href="https://gitter.im/tamarel/wikiCook">Inception</a></li>
+<li><a href="https://gitter.im/tamarel/wikiCook">Development</a></li>
+<li><a href="https://gitter.im/tamarel/wikiCook">User Manual</a></li>
 </ul>
 
 
