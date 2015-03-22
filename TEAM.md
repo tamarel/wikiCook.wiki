@@ -16,10 +16,11 @@ she want to learn cook but having trouble when she read recipes.
 people that want cook easily.
 companies that want marketing their products.
 
-<p><h2>Methods of communication:</h2></p>
-
 <p><h2>Team values:</h2></p>
-responsibility.
-value to the community.
-Collaborating, supporting and respecting one another.
-Developing a highly motivated, valued.
+<ul>
+<li>responsibility.</li>
+<li>value to the community.</li>
+<li>Collaborating, supporting and respecting one another.</li>
+<li>Developing a highly motivated, valued.</li>
+</ul>
+<p><h2>Methods of communication:</h2></p>
