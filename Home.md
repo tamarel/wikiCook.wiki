@@ -1,1 +1,1 @@
-Welcome to the wikiCook wiki!
+<h1>project name: wikiCook</h1>
