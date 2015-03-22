@@ -15,7 +15,7 @@ Our vision is to bring people that wants to cook easily as possible and to help 
 
 <h2>Relevat Pages:</h2>
 <ul>
-<li><a href="https://gitter.im/tamarel/wikiCook">Team</a></li>
+<li><a href="https://github.com/tamarel/wikiCook/wiki/TEAM">Team</a></li>
 <li><a href="https://gitter.im/tamarel/wikiCook">Chat</a></li>
 <li><a href="https://github.com/tamarel/wikiCook/wiki/Inception">Inception</a></li>
 <li><a href="https://github.com/tamarel/wikiCook/wiki/Development-process">Development</a></li>
