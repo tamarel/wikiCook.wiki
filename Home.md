@@ -3,5 +3,5 @@
 
  </p>
 
-<h2>The main goal of BESTeVent project and our vision.</h2>
+<h2>The main goal of wikiCook project and our vision.</h2>
 
