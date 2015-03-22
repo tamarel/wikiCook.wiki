@@ -12,3 +12,5 @@ Using our project's site, the user connect to wikiCook and he can upload recipes
 guest users can watch simulator  and read recipes.
 
 Our vision is to bring people that wants to cook easily as possible and to help them be more organize during the recipe. 
+
+<h2>Relevat Pages:</h2>
