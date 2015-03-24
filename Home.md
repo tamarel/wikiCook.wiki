@@ -1,6 +1,6 @@
 <h1>Project name: wikiCook</h1>
 <p>
-![text to link]( http://upng.co.il/uploads/4eb14c5367129ee22e74c863b7b7aaa3.png)
+<figure><img src="http://upng.co.il/uploads/4eb14c5367129ee22e74c863b7b7aaa3.png" alt="image"></figure>  
  </p>
 
 <h2>The main goal of wikiCook project and our vision.</h2>
