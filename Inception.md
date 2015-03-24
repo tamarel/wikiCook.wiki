@@ -10,4 +10,13 @@
  <li>View recipes.</li>
  <li>Upload a recipe.</li>
  <li> timer for baking time / Cooking.</li>
+
+</h2>Planning and Evaluation:</h2>
+| Task     |  deadline Estimated   | 
+|----------|:---------------------:|
+| login    |     2-3 days          |
+| Preparing template for cooking by recipe |  6-7 days |
+| col 3 is |  |
+    
+
 <p></p>
