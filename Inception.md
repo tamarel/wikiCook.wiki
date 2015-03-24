@@ -11,8 +11,7 @@
  <li>Upload a recipe.</li>
  <li> timer for baking time / Cooking.</li>
 
-</h2>Planning and Evaluation:</h2>
-
+<h2>Planning and Evaluation:</h2>
 | Task                                     |  deadline Estimated   | 
 |------------------------------------------|:---------------------:|
 | login                                    |      2-3 days         |
