@@ -7,5 +7,7 @@
 
 
 <h2>Initial list of product features:</h2>
-
+ <li>View recipes.</li>
+ <li>Upload a recipe.</li>
+ <li> timer for baking time / Cooking.</li>
 <p></p>
