@@ -1,5 +1,13 @@
 <h1>Inception</h1>
 
+<h2>How to Work planned:</h2>
+<li>Initial planning work</li>
+<li>The division of labor among team members</li>
+<li>Write code and template</li>
+<li>Design</li>
+
+
+
 <h2>Risk Management:</h2>
 <ul>
 <li>Food manufacturers - profitable venture companies advertise their products.<li>
