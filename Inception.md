@@ -16,6 +16,11 @@
 |------------------------------------------|:---------------------:|
 | login                                    |      2-3 days         |
 | Preparing template for cooking by recipe |      6-7 days         |
+| DATA BASE                                |      10 days          |
+| Design                                   |      6-7 days         |
+| Troubleshooting and finalizing           |      4-5 days         |
+
+
     
 
 <p></p>
