@@ -16,6 +16,9 @@ she want to learn cook but having trouble when she read recipes.
 people that want cook easily.
 companies that want marketing their products.
 
+<p><h2>Interested:</h2></p>
+Interested parties are companies advertising products to prepare recipes
+
 <p><h2>Team values:</h2></p>
 <ul>
 <li>responsibility.</li>
