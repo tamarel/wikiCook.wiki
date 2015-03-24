@@ -17,8 +17,7 @@ people that want cook easily.
 companies that want marketing their products.
 
 <p><h2>Interested:</h2></p>
-Interested parties are companies advertising products to prepare recipes
-
+Interested companies wanting to advertise their products to be used for preparing the recipe.
 <p><h2>Team values:</h2></p>
 <ul>
 <li>responsibility.</li>
