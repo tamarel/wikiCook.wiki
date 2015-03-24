@@ -3,6 +3,6 @@
 <h2>Risk Management:</h2>
 <ul>
 <li>Food manufacturers - profitable venture companies advertise their products.<li>
- A possible solution-needed Site distribution in social networking sites.
+ A possible solution-Marketing and advertising in social networks.
 
 <p></p>
