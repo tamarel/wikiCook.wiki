@@ -1,4 +1,4 @@
-<h1>TEAM </h1>
+<h1>Team </h1>
 <p><h2>Team member's:</h2></p>
 <ul>
 <li>Omri Sharvit</li>
