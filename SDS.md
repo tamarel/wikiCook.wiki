@@ -1,36 +1,36 @@
 # SDS
 
 
-## 1. Main Page
-<p>1a. the main goal of design page are: </p>
-Prioritize the construction site preparation main screens and logging tests accessed, recipe simulation, test readiness and access to all the features, test streamlining access to information, test data security.
-1b.
-1. web-based service provider based Paas.
-Major risk: that we can not provide all the functionality required time.
-2. User Authentication.
-Secondary risk: prevention of attacks on the site, this problem will be solved by accessed by Google login.
-3. The effective access to information.
-Risk: Submit a giver while unlikely, we solve by testing data access time.
-4. Checking accuracy.
-Risk: Search Results incorrectly recipes, we solve by correct planning and testing.
+</l1>## 1. Main Page</l1>
+<l1>1a. the main goal of design page are: </l1>
+<l1>Prioritize the construction site preparation main screens and logging tests accessed, recipe simulation, test readiness and access to all the features, test streamlining access to information, test data security.</l1>
+<l1>1b.</l1>
+<l1>1. web-based service provider based Paas.</l1>
+<l1>Major risk: that we can not provide all the functionality required time.</l1>
+<l1>2. User Authentication.</l1>
+<l1>Secondary risk: prevention of attacks on the site, this problem will be solved by accessed by Google login.</l1>
+<l1>3. The effective access to information.</l1>
+<l1>Risk: Submit a giver while unlikely, we solve by testing data access time.</l1>
+<l1>4. Checking accuracy.</l1>
+<l1>Risk: Search Results incorrectly recipes, we solve by correct planning and testing.</l1>
 
 
-## 2. Deployment Diagrams
-
-
-
-## 3. CRC Cards & Class/Object
+<l1>## 2. Deployment Diagrams</l1>
 
 
 
-## 4. Sequence Diagrams
+<l1>## 3. CRC Cards & Class/Object</l1>
 
 
 
-## 5. Persistence
-The data will be saved in the Data store provided by Google App Engine, there will be a table that keeps Recipes: According to these tables will be provided simulation data, and preparation of the recipe.
-Table keeps the names of subscribers: by this table, we can see who ranks recipe.
-2 Tables that their relationship is that the recipes stored in Table 1 will be able to rank customers stored in Table 2.
+<l1>## 4. Sequence Diagrams</l1>
+
+
+
+<l1>## 5. Persistence</l1>
+<l1>The data will be saved in the Data store provided by Google App Engine, there will be a table that keeps Recipes: </l1>According to these tables will be provided simulation data, and preparation of the recipe.</l1>
+<l1>Table keeps the names of subscribers: by this table, we can see who ranks recipe.</l1>
+<l1>2 Tables that their relationship is that the recipes stored in Table 1 will be able to rank customers stored in Table 2.</l1>
 
 ## 6. Non-Functional Requirements
-Advertising of companies that provide products recipes, based on the design on this page, the spaces of the site, according to this page is provided priority to this requirement, in addition to table uml there is a demand and use this functionality.
+<l1>Advertising of companies that provide products recipes, based on the design on this page, the spaces of the site, according to this page is provided priority to this requirement, in addition to table uml there is a demand and use this functionality.</l1>
