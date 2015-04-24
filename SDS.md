@@ -22,7 +22,9 @@
 
 
 ## 3. CRC Cards & Class/Object
-
+<p>
+<figure><img src="http://srv2.jpg.co.il/4/553a86d4a7894.png" alt="image"></figure>  
+ </p>
 
 
 ## 4. Sequence Diagrams
