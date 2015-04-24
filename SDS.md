@@ -16,7 +16,9 @@
 
 
 ## 2. Deployment Diagrams
-
+<p>
+<figure><img src="http://upng.co.il/uploads/4eb14c5367129ee22e74c863b7b7aaa3.png" alt="image"></figure>  
+ </p>
 
 
 ## 3. CRC Cards & Class/Object
