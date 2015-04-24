@@ -1,8 +1,7 @@
 # SDS
 
 
-1. Main Page
-***
+## 1. Main Page
 1a. the main goal of design page are: 
 Prioritize the construction site preparation main screens and logging tests accessed, recipe simulation, test readiness and access to all the features, test streamlining access to information, test data security.
 1b.
@@ -16,24 +15,22 @@ Risk: Submit a giver while unlikely, we solve by testing data access time.
 Risk: Search Results incorrectly recipes, we solve by correct planning and testing.
 
 
-2. Deployment Diagrams
-***
+## 2. Deployment Diagrams
 
 
-3. CRC Cards & Class/Object
-***
+
+## 3. CRC Cards & Class/Object
 
 
-4. Sequence Diagrams
-***
+
+## 4. Sequence Diagrams
 
 
-5. Persistence
-***
+
+## 5. Persistence
 The data will be saved in the Data store provided by Google App Engine, there will be a table that keeps Recipes: According to these tables will be provided simulation data, and preparation of the recipe.
 Table keeps the names of subscribers: by this table, we can see who ranks recipe.
 2 Tables that their relationship is that the recipes stored in Table 1 will be able to rank customers stored in Table 2.
 
-6. Non-Functional Requirements
-***
+## 6. Non-Functional Requirements
 Advertising of companies that provide products recipes, based on the design on this page, the spaces of the site, according to this page is provided priority to this requirement, in addition to table uml there is a demand and use this functionality.
