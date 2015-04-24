@@ -2,7 +2,7 @@
 
 
 ## 1. Main Page
-`1a. the main goal of design page are: `
+1a. the main goal of design page are: 
 Prioritize the construction site preparation main screens and logging tests accessed, recipe simulation, test readiness and access to all the features, test streamlining access to information, test data security.
 1b.
 1. web-based service provider based Paas.
