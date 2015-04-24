@@ -5,11 +5,12 @@
 <p>1a. the main goal of design page are: </p>
 <p>Prioritize the construction site preparation main screens and logging tests accessed, recipe simulation, test readiness and access to all the features, test streamlining access to information, test data security.</p>
 <p>1b.</p>
-|**Priority**                           | **Risks**                                                         |
-|1.web-based service provider based Paas|that we can not provide all the functionality required time.       |
-|2. User Authentication                 |prevention of attacks on the site, twill be solved by accessed by Google login.     |
+|**Priority**                            | **Risks**                                                         |
+| -------------------------------------- | ----------------------------------------------------------------- | 
+|1.web-based service provider based Paas |that we can not provide all the functionality required time.       |
+|2. User Authentication |prevention of attacks on the site, twill be solved by accessed by Google login.     |
 |3. The effective access to information |Submit a giver while unlikely, we solve by testing data access time.|
-|4. Checking accuracy.                  |Search Results incorrectly recipes, we solve by correct planning and testing.|
+|4. Checking accuracy.         |Search Results incorrectly recipes, we solve by correct planning and testing.|
 
 
 
