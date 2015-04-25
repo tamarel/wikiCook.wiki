@@ -27,6 +27,8 @@
 
 
 ## 4. Sequence Diagrams
+<figure><img src="http://srv1.jpg.co.il/1/553b3c801e16f.png" alt="image"></figure>  
+ </p>
 
 
 
