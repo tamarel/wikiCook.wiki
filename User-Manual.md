@@ -33,5 +33,5 @@ When creating a new recipe.
 
 ### report a bug
 
-You can use the option "contact us" and send us the problem, you just need to set the title to "report bug".
-Add a new issue with "bug" type to our repository.
+You can use the option "contact us" and send us the problem, you just need to set the titl ( to "report bug".
+Add a new issue with "bug" type to our repository [new issue](https://github.com/tamarel/wikiCook/issues/new)
