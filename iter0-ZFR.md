@@ -21,7 +21,7 @@ soon.
 - [Developer guide] (https://github.com/tamarel/wikiCook/wiki/Developer-guide)
 
 ####Next iter - ZFR
-- [Huboard\iter1- ZFR] (https://github.com/tamarel/wikiCook/milestones/Ite1-MVP)
+- [iter1- ZFR] (https://github.com/tamarel/wikiCook/milestones/Ite1-MVP)
 
 ####Prototype
 - [wikiCook prototype version] ()
