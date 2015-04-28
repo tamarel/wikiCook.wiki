@@ -18,7 +18,8 @@ folders:
 ##Compilation & Running 
 In order to compile this project-code you will need to install:
 <br>
-1. 'Python' - https://www.python.org/
+1. 'Python' - https://www.python.org
+
 2. 'PyCharm' - smart code editor - https://www.jetbrains.com/pycharm/
 <br/>Compile, build and run.
 
