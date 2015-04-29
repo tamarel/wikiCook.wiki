@@ -29,7 +29,7 @@ Our vision is to bring people that wants to cook easily as possible and to help 
 <li><a href="https://www.dropbox.com/s/a2ntw43njvhx9te/SOW.docx?dl=0">SOW</a></li>
 <li><a href="https://docs.google.com/document/d/1yv4SZvwVO6jdpuTyd7Z07OcgOvbF9dKND14b_zEq_Vo/edit">SRS</a></li>
 <li><a href="https://github.com/tamarel/wikiCook/wiki/SDS">SDS</a></li>
-<li><a href="https://github.com/tamarel/wikiCook/wiki/SDS">ZFR</a></li>
+<li><a href="https://github.com/tamarel/wikiCook/wiki/iter0-ZFR">ZFR</a></li>
 </ul>
 <h2>Developing Stages:</h2>
 
