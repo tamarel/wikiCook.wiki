@@ -13,4 +13,8 @@ You can see the result in our website: wiki-cook
 every team member add one page, the  css file  we work together .
 and together after decisions we marge the project.  
 
+## our progress
+
 [issues](https://github.com/tamarel/wikiCook/issues)
+
+[milestones](https://github.com/tamarel/wikiCook/milestones)
