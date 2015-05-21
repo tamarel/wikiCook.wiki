@@ -18,3 +18,6 @@ and together after decisions we marge the project.
 [issues](https://github.com/tamarel/wikiCook/issues)
 
 [milestones](https://github.com/tamarel/wikiCook/milestones)
+
+##task list
+[huboard] (https://huboard.com/tamarel/wikiCook#/)
