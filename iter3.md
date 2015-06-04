@@ -3,7 +3,8 @@
 
 ##Iteration Goal
 
-The goal of the thired iteration is mainly to create simulator+ resipe page+real data(from data base). This way everyone, including us, could by add resipe+picture in  our site and look for resipe and try the simulator for this resipe.
+The goal of the thired iteration is mainly to create simulator+ resipe page+real data(from data base).
+ This way everyone, including us, could  add resipe+picture in our web site , Watch  resipes and try the simulator for this resipe.
 
 You can see the result in our website: [wiki-cook ](https://wiki-cook.appspot.com)
 
