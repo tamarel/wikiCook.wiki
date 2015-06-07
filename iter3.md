@@ -22,3 +22,6 @@ and together after decisions we marge the project.
 
 ##task list
 [huboard] (https://huboard.com/tamarel/wikiCook#/)
+
+## summary interation:
+[summary](https://docs.google.com/document/d/1uwvWzIShPjMe635mGUH8OxLi3Tonv5AsZyB1WKEkzCM/edit?usp=sharing)
