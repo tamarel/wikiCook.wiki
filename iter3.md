@@ -24,4 +24,4 @@ and together after decisions we marge the project.
 [huboard] (https://huboard.com/tamarel/wikiCook#/)
 
 ## summary interation:
-[summary](https://docs.google.com/document/d/1uwvWzIShPjMe635mGUH8OxLi3Tonv5AsZyB1WKEkzCM/edit?usp=sharing)
+[summary](https://docs.google.com/document/d/1qkheRJiFiDkkHoCPIpEjRgNFl_GwSyGGFmcJbreDlfA/edit?usp=sharing)
