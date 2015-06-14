@@ -27,7 +27,7 @@
 
 ## 3. CRC Cards & Class/Object
 <p>
-<figure><img src="http://srv2.jpg.co.il/4/553a86d4a7894.png" alt="image"></figure>  
+<figure><img src="http://srv1.jpg.co.il/8/557dd64ee20fa.png" alt="image"></figure>  
  </p>
 
 
