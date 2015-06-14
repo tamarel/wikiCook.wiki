@@ -21,7 +21,7 @@
 
 ## 2. Deployment Diagrams
 <p>
-<figure><img src="http://srv2.jpg.co.il/1/553a80aa94b4e.png" alt="image"></figure>  
+<figure><img src="http://jpg.co.il/view/557dd32ddf54c.png" alt="image"></figure>  
  </p>
 
 
