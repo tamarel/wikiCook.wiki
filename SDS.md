@@ -5,12 +5,17 @@
 <p>1a. the main goal of design page are: </p>
 <p>Prioritize the construction site preparation main screens and logging tests accessed, recipe simulation, test readiness and access to all the features, test streamlining access to information, test data security.</p>
 <p>1b.</p>
-|**number**|**Priority**                            | **Risks**                                              |         
-| ----- |--------------------------------- | --------------------------------------------------------------- | 
-|1|web-based service provider based Paas |that we can not provide all the functionality required time.       |
-|2| User Authentication |prevention of attacks on the site, twill be solved by accessed by Google login.     |
-|3| The effective access to information |Submit a giver while unlikely, we solve by testing data access time.|
-|4| Checking accuracy.         |Search Results incorrectly recipes, we solve by correct planning and testing.|
+|**number**|**ability**  |**description**               | **Risks**                            |         
+| ----- | ------------ | ------------------------------ | ------------------------------------ | 
+|1|google login        |only user can add recipes               |high|
+|2|add photo to recipe |user can upload picture to recipe       |low|
+|3|add simulator to recipe |user can add steps to recipe to simulate it.|low|
+|4|Rate a recipe |user can Rate a recipe after trying|low|
+|5|watch a recipe |every one can watch a recipe |low|
+|5|watch a top recipes |every one can watch the most seen recipes |low|
+|6|watch my recipe |user can watch all recipes that he added |low|
+|7|search recipe |every one can search recipe |low|
+|8|offers to improve  |every one can send offers to improve to web site |low|
 
 
 
