@@ -19,3 +19,7 @@ Implementation evaluation plan:
 |    2     |Fix login entry | 24-48 hours|
 |    3     |Build top view recipes| 14-18 hours|
 |    4     |Sending email| 8-10 hours|
+
+####Tasks Status
+- [Issues](https://github.com/tamarel/wikiCook/issues)
+- [Huboard](https://huboard.com/tamarel/wikiCook#/)
