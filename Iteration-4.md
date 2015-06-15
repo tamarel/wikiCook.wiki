@@ -10,8 +10,7 @@ We will complete the following tasks :
 |    2      | Fix login entry | From now on every one will be able to enter the site and see recipes but for uploading recipe and watch simulator must connecting .  |
 |    3     | Build top view recipes| Adding feature of most view recipe |
 |    4     | Sending email |  users will be able to contact us by email.|
-
-
+<br>
 Implementation evaluation plan:
 ####
 |          |           Title                       | Estimate Time (hours)|
@@ -20,8 +19,7 @@ Implementation evaluation plan:
 |    2     |Fix login entry | 24-48 hours|
 |    3     |Build top view recipes| 14-18 hours|
 |    4     |Sending email| 8-10 hours|
-
-
+<br>
 ####Tasks Status
 - [Issues](https://github.com/tamarel/wikiCook/issues)
 - [Huboard](https://huboard.com/tamarel/wikiCook#/)
