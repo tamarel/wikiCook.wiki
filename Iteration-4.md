@@ -4,7 +4,7 @@
 We will complete the following tasks : 
 
 ####
-| #        |           Goals                      |           Description            |
+|          |           Goals                      |           Description            |
 |----------|---------------------------------------|----------------------------------|
 |    1     | Build recipe page by specific user with option for deleting  | User will be able to upload recipes and watch his own recipes in personl page and also delete them.  |
 |    2      | Fix login entry | From now on every one will be able to enter the site and see recipes but for uploading recipe and watch simulator must connecting .  |
@@ -13,7 +13,7 @@ We will complete the following tasks :
 
 Implementation evaluation plan:
 ####
-| #        |           Title                       | Estimate Time (hours)|
+|          |           Title                       | Estimate Time (hours)|
 |----------|---------------------------------------|------------------|
 |    1     |Build recipe page by specific user | 10-12 hours| 
 |    2     |Fix login entry | 24-48 hours|
