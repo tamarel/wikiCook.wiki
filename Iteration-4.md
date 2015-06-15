@@ -25,8 +25,8 @@ We will complete the following tasks :
 - [Huboard](https://huboard.com/tamarel/wikiCook#/)
 
 ####Task Board before and after
-Screenshots [before](http://up415.siz.co.il/up2/eniz30mnziwj.jpg) 
+Task Board [before](http://up415.siz.co.il/up2/eniz30mnziwj.jpg) 
 <br>
-Screenshots [after](http://up415.siz.co.il/up2/htwmnmitd2on.jpg)
+Task Board [after](http://up415.siz.co.il/up2/htwmnmitd2on.jpg)
 # Iteration Summary
 TODO
