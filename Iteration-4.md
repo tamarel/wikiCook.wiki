@@ -23,3 +23,5 @@ Implementation evaluation plan:
 ####Tasks Status
 - [Issues](https://github.com/tamarel/wikiCook/issues)
 - [Huboard](https://huboard.com/tamarel/wikiCook#/)
+<br>
+####[Round Summary]
