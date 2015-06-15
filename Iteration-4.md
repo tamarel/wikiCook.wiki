@@ -23,6 +23,6 @@ We will complete the following tasks :
 #### Tasks Status
 - [Issues](https://github.com/tamarel/wikiCook/issues)
 - [Huboard](https://huboard.com/tamarel/wikiCook#/)
-<br>
+
 # Iteration Summary
 TODO
