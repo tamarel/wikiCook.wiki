@@ -24,5 +24,9 @@ We will complete the following tasks :
 - [Issues](https://github.com/tamarel/wikiCook/issues)
 - [Huboard](https://huboard.com/tamarel/wikiCook#/)
 
+####Task Board before and after
+Screenshots [before](http://up415.siz.co.il/up2/eniz30mnziwj.jpg) 
+<br>
+Screenshots [after](http://up415.siz.co.il/up2/htwmnmitd2on.jpg)
 # Iteration Summary
 TODO
