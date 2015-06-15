@@ -11,7 +11,7 @@ We will complete the following tasks :
 |    3     | Build top view recipes| Adding feature of most view recipe |
 |    4     | Sending email |  users will be able to contact us by email.|
 <br>
-Implementation evaluation plan:
+#### Implementation evaluation plan:
 ####
 |          |           Title                       | Estimate Time (hours)|
 |----------|---------------------------------------|------------------|
@@ -20,8 +20,8 @@ Implementation evaluation plan:
 |    3     |Build top view recipes| 14-18 hours|
 |    4     |Sending email| 8-10 hours|
 <br>
-####Tasks Status
+#### Tasks Status
 - [Issues](https://github.com/tamarel/wikiCook/issues)
 - [Huboard](https://huboard.com/tamarel/wikiCook#/)
 <br>
-Round Summary
+#### Round Summary
