@@ -86,7 +86,7 @@ Data store -  fetchers:
 <br></br>
 
 ## 4. Sequence Diagrams
-<figure><img src="http://srv1.jpg.co.il/9/557dda5ea959e.png" alt="image"></figure>  
+<figure><img src="http://www.israup.net/images/8a3814e758375bd5aebe1ebe233cd22c.PNG" alt="image"></figure>  
 
 
 
