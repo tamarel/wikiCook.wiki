@@ -33,7 +33,7 @@
 <br></br>
 ## 3. CRC Cards & Class/Object
 <p>
-<figure><img src="http://srv1.jpg.co.il/8/557dd64ee20fa.png" alt="image"></figure>  
+<figure><img src="http://www.israup.net/images/057a6908d2c52922d331c9274a2058e5.PNG" alt="image"></figure>  
  </p>
 
 <br></br>
