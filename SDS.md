@@ -107,4 +107,4 @@ Data store -  fetchers:
 |3|edit different user recipes |Low|Low|Software testing and exceptions handling|
 |4|Lack of time for complete|High|High|Split the work between the members|
 
-##<li><a href="https://github.com/tamarel/wikiCook/wiki/User-Manual">8.User Manual </a></li>
+##<a href="https://github.com/tamarel/wikiCook/wiki/User-Manual">8.User Manual </a>
