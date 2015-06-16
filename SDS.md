@@ -1,10 +1,12 @@
 # SDS
 
 
-## 1. Main Page
-<p>1a. the main goal of design page are: </p>
-<p>Prioritize the construction site preparation main screens and logging tests accessed, recipe simulation, test readiness and access to all the features, test streamlining access to information, test data security.</p>
-<p>1b.</p>
+##  Main Page
+<p>. the main goal of design page are: </p>
+<p>a. Preparation for the realization of our software.</p>
+<p>b. Help us to split the tasks of the implementation between team members.</p>
+<p>c. Checking correctness of software design..</p>
+<p></p>
 |**number**|**ability**  |**description**               | **Risks**                            |         
 | ----- | ------------ | ------------------------------ | ------------------------------------ | 
 |1|google login        |only user can add recipes               |high|
@@ -56,4 +58,3 @@
 |6|watch my recipe |user can watch all recipes that he added |low|||
 |7|search recipe |every one can search recipe |low|||
 |8|offers to improve  |every one can send offers to improve to web site |low|||
-
