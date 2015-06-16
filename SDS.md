@@ -11,7 +11,7 @@
 
 
 ##   Capabilities
-
+<br></br>
 <p></p>
 |**number**|**ability**  |**description**               | **Risks**                            |         
 | ----- | ------------ | ------------------------------ | ------------------------------------ | 
@@ -25,8 +25,9 @@
 |7|offers to improve  |every one can send offers to improve to web site |low|
 
 
-
+<br></br>
 ## 2. Deployment Diagrams
+<br></br>
 <p>
 <figure><img src="http://www.israup.net/images/937caaba1e8075a97b1aae1cedd8d4ba.PNG" alt="image"></figure>  
  </p>
@@ -34,38 +35,54 @@
 
 
 ## 3. CRC Cards & Class/Object
+<br></br>
 <p>
 <figure><img src="http://www.israup.net/images/b984614ee67fffa6a70133394783d27c.PNG" alt="image"></figure>  
  </p>
-user -  can use  wiki-cook web side with corrent fetchers:
+<br></br>
+### user -  can use  wiki-cook web side with corrent fetchers:
+<br></br>
 <br></br>
 -watch recipes-
-<br></br> 
+<br></br>
+<br></br>
 -write complaint-
 <br></br>
+<br></br>
 -watch and rate recipe-
-<br></br> 
+<br></br>
+<br></br>
 -watch most seen recipes -
 <br></br>
-Registered User -  can use  wiki-cook web side with user fetchers In addition also this  fetchers:
+<br></br>
+###Registered User -  can use  wiki-cook web side with user fetchers In addition also this  fetchers:
+<br></br>
 <br></br>
 -add recipe-
-<br></br> 
+<br></br>
+<br></br>
 -watch simulation-
 <br></br>
+<br></br>
 -add photo-
-<br></br> 
+<br></br>
+<br></br>
 -recipe By User page-
 <br></br>
-Data store -  fetchers:
 <br></br>
--culc rate-
-<br></br> 
+###Data store -  fetchers:
+<br></br>
+<br></br>-culc rate-
+<br></br>
+<br></br>
 -culc most seen recipes-
 <br></br>
+<br></br>
 -save recipe-
-<br></br> 
+<br></br>
+<br></br>
 -delete recipe-
+<br></br>
 <br></br>
 
 ## 4. Sequence Diagrams
