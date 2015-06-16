@@ -6,6 +6,8 @@
 <p>a. Preparation for the realization of our software.</p>
 <p>b. Help us to split the tasks of the implementation between team members.</p>
 <p>c. Checking correctness of software design..</p>
+<br></br>
+##  Capabilities:
 <p></p>
 |**number**|**ability**  |**description**               | **Risks**                            |         
 | ----- | ------------ | ------------------------------ | ------------------------------------ | 
