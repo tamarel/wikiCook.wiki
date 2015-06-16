@@ -2,8 +2,8 @@
 
 
 ##  Main Page
-<p>according to the use cases and the user stories we described on the SRS page before, we'll build a guideline scheme for our project.<p>
-<p>the main page  we'll describe the structure of the project,.
+<p>According to the use cases and the user stories we described on the SRS page before, we'll build a guideline scheme for our project.<p>
+<p>the main page  will describe the structure of the project,.
 <p> the main goal of design page are: </p>
 <p>a. Preparation for the realization of our software.</p>
 <p>b. Help us to split the tasks of the implementation between team members.</p>
@@ -15,14 +15,14 @@
 <p></p>
 |**number**|**ability**  |**description**               | **Risks**                            |         
 | ----- | ------------ | ------------------------------ | ------------------------------------ | 
-|1|google login        |only user can add recipes               |high|
-|2|add photo to recipe |user can upload picture to recipe       |low|
-|3|add simulator to recipe |user can add steps to recipe to simulate it.|low|
-|4|Rate a recipe |user can Rate a recipe after trying|low|
-|5|watch a recipe |every one can watch a recipe |low|
-|5|watch a top recipes |every one can watch the most seen recipes |low|
-|6|watch my recipe |user can watch all recipes that he added |low|
-|7|offers to improve  |every one can send offers to improve to web site |low|
+|1|Google login        |only user can add recipes               |high|
+|2|Add photo to recipe |user can upload picture to recipe       |low|
+|3|Add simulator to recipe |user can add steps to recipe to simulate it.|low|
+|4|Rate a recipe |user can Rate a recipe after use|low|
+|5|Watch a recipe |every one can watch a recipe |low|
+|5|Watch a top recipes |every one can watch the most seen recipes |low|
+|6|Watch my recipe |user can watch all recipes that he added |low|
+|7|Offers to improve  |every one can send offers to improve to web site |low|
 
 
 <br></br>
@@ -40,7 +40,7 @@
 <figure><img src="http://www.israup.net/images/b984614ee67fffa6a70133394783d27c.PNG" alt="image"></figure>  
  </p>
 <br></br>
-user -  can use  wiki-cook web side with corrent fetchers:
+user -  can use  wiki-cook web site with current features:
 <br></br>
 <br></br>
 -watch recipes
@@ -55,7 +55,7 @@ user -  can use  wiki-cook web side with corrent fetchers:
 -watch most seen recipes 
 <br></br>
 <br></br>
-Registered User -  can use  wiki-cook web side with user fetchers In addition also this  fetchers:
+Registered User -  can use  wiki-cook web site with user features In addition also this  features:
 <br></br>
 <br></br>
 -add recipe
@@ -70,12 +70,12 @@ Registered User -  can use  wiki-cook web side with user fetchers In addition al
 -recipe By User page
 <br></br>
 <br></br>
-Data store -  fetchers:
+Data store -  features:
 <br></br>
-<br></br>-culc rate
+<br></br>-calc rate
 <br></br>
 <br></br>
--culc most seen recipes
+-calc most seen recipes
 <br></br>
 <br></br>
 -save recipe
@@ -102,7 +102,7 @@ Data store -  fetchers:
 ##7.Risks Management
 |number|Risk|Level of effect|Probability|Avoidance steps|         
 | ----- | ------------ | ------------------------------ | ------------------------------- | ----------------- |
-|1|Low security level|high|Medium|use googel login|
+|1|Low security level|high|Medium|use google login|
 |2|Unstable web service|Low|Low	|Software testing and exceptions handling|
 |3|edit different user recipes |Low|Low|Software testing and exceptions handling|
 |4|Lack of time for complete|High|High|Split the work between the members|
