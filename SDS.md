@@ -28,6 +28,7 @@
 <p>
 <figure><img src="http://www.israup.net/images/937caaba1e8075a97b1aae1cedd8d4ba.PNG" alt="image"></figure>  
  </p>
+<p>wiki-cook  work with python web and google data store to save the data, using google API service especially for the registration and works on devices that own browser.</p>
 
 <br></br>
 ## 3. CRC Cards & Class/Object
