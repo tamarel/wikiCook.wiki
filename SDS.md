@@ -10,7 +10,7 @@
 <p>c. Checking correctness of software design..</p>
 <br></br>
 
-##  Capabilities
+##   Capabilities
 
 <p></p>
 |**number**|**ability**  |**description**               | **Risks**                            |         
@@ -47,7 +47,6 @@
 <br></br> 
 -watch most seen recipes -
 <br></br>
-</p>
 <p>Registered User -  can use  wiki-cook web side with user fetchers In addition also this  fetchers:
 <br></br>
 -add recipe-
@@ -58,7 +57,6 @@
 <br></br> 
 -recipe By User page-
 <br></br>
-</p>
 <p>Data store -  fetchers:
 <br></br>
 -culc rate-
@@ -70,6 +68,7 @@
 -delete recipe-
 </p>
 <br></br>
+
 ## 4. Sequence Diagrams
 <figure><img src="http://srv1.jpg.co.il/9/557dda5ea959e.png" alt="image"></figure>  
  </p>
