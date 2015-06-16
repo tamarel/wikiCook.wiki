@@ -44,3 +44,18 @@
 
 ## 6. Non-Functional Requirements
 <p>Advertising of companies that provide products recipes, based on the design on this page, the spaces of the site, according to this page is provided priority to this requirement, in addition to table uml there is a demand and use this functionality.</p>
+
+##7.Risks Management
+|**number**|**Risk**  |**Level of effect**               | **Probability**                |**Avoidance steps**|         
+| ----- | ------------ | ------------------------------ | ------------------------------- | ----------------- |
+|1|google login        |only user can add recipes               |high|||
+|2|add photo to recipe |user can upload picture to recipe       |low|||
+|3|add simulator to recipe |user can add steps to recipe to simulate it.|low|||
+|4|Rate a recipe |user can Rate a recipe after trying|low|||
+|5|watch a recipe |every one can watch a recipe |low|||
+|5|watch a top recipes |every one can watch the most seen recipes |low|||
+|6|watch my recipe |user can watch all recipes that he added |low|||
+|7|search recipe |every one can search recipe |low|||
+|8|offers to improve  |every one can send offers to improve to web site |low|||
+
+
