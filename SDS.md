@@ -33,9 +33,26 @@
 <br></br>
 ## 3. CRC Cards & Class/Object
 <p>
-<figure><img src="http://www.israup.net/images/057a6908d2c52922d331c9274a2058e5.PNG" alt="image"></figure>  
+<figure><img src="http://www.israup.net/images/b984614ee67fffa6a70133394783d27c.PNG" alt="image"></figure>  
  </p>
-
+<p>user -  can use  wiki-cook web side with corrent fetchers:
+-watch recipes- 
+-write complaint-
+-watch and rate recipe- 
+-watch most seen recipes -
+</p>
+<p>Registered User -  can use  wiki-cook web side with user fetchers In addition also this  fetchers:
+-add recipe- 
+-watch simulation-
+-add photo- 
+-recipe By User page-
+</p>
+<p>Data store -  fetchers:
+-culc rate- 
+-culc most seen recipes-
+-save recipe- 
+-delete recipe-
+</p>
 <br></br>
 ## 4. Sequence Diagrams
 <figure><img src="http://srv1.jpg.co.il/9/557dda5ea959e.png" alt="image"></figure>  
