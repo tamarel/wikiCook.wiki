@@ -103,7 +103,7 @@ Data store -  fetchers:
 |number|Risk|Level of effect|Probability|Avoidance steps|         
 | ----- | ------------ | ------------------------------ | ------------------------------- | ----------------- |
 |1|Low security level|high|Medium|use googel login|
-|2|add photo to recipe |user can upload picture to recipe       |low|||
+|2|Unstable web service|Low|Low	|Software testing and exceptions handling
 |3|add simulator to recipe |user can add steps to recipe to simulate it.|low|||
 |4|Rate a recipe |user can Rate a recipe after trying|low|||
 |5|watch a recipe |every one can watch a recipe |low|||
