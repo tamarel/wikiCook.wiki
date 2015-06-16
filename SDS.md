@@ -81,5 +81,6 @@
 |2|Unstable web service|Low|Low	|Software testing and exceptions handling|
 |3|edit different user recipes |Low|Low|Software testing and exceptions handling|
 |4|Lack of time for complete|High|High|Split the work between the members|
+|5|Lack of space in datastore|Medium|High|Pay money to google and add more space , be efficent with our space.|
 
 ##<a href="https://github.com/tamarel/wikiCook/wiki/User-Manual">8.User Manual </a>
