@@ -1,3 +1,4 @@
+###
 # SDS
 
 
@@ -11,7 +12,7 @@
 
 
 ##   Capabilities
-<br></br>
+
 <p></p>
 |**number**|**ability**  |**description**               | **Risks**                            |         
 | ----- | ------------ | ------------------------------ | ------------------------------------ | 
@@ -35,55 +36,29 @@
 
 
 ## 3. CRC Cards & Class/Object
-<br></br>
+
 <p>
 <figure><img src="http://www.israup.net/images/b984614ee67fffa6a70133394783d27c.PNG" alt="image"></figure>  
  </p>
-<br></br>
-user -  can use  wiki-cook web site with current features:
-<br></br>
-<br></br>
--watch recipes
-<br></br>
-<br></br>
--write complaint
-<br></br>
-<br></br>
--watch and rate recipe
-<br></br>
-<br></br>
--watch most seen recipes 
-<br></br>
-<br></br>
-Registered User -  can use  wiki-cook web site with user features In addition also this  features:
-<br></br>
-<br></br>
--add recipe
-<br></br>
-<br></br>
--watch simulation
-<br></br>
-<br></br>
--add photo
-<br></br>
-<br></br>
--recipe By User page
-<br></br>
-<br></br>
-Data store -  features:
-<br></br>
-<br></br>-calc rate
-<br></br>
-<br></br>
--calc most seen recipes
-<br></br>
-<br></br>
--save recipe
-<br></br>
-<br></br>
--delete recipe
-<br></br>
-<br></br>
+
+**Simple user -  can use wiki-cook web site with the next features:**
+* Watch recipes
+* Write complaint
+* Watch and rate recipe
+* Watch most seen recipes 
+
+**Registered User - can use  wiki-cook web site with more features than simple user , this is the features:**
+* Add recipe
+* Watch simulation
+* Add photo
+* Recipe page by user
+
+**Data store -  features:**
+
+* Calculation of the most seen recipes
+* Save recipes
+* Delete recipes
+
 
 ## 4. Sequence Diagrams
 <figure><img src="http://www.israup.net/images/8a3814e758375bd5aebe1ebe233cd22c.PNG" alt="image"></figure>  
