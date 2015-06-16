@@ -2,7 +2,9 @@
 
 
 ##  Main Page
-<p>. the main goal of design page are: </p>
+<p>according to the use cases and the user stories we described on the SRS page before, we'll build a guideline scheme for our project.<p>
+<p>the main page  we'll describe the structure of the project,.
+<p> the main goal of design page are: </p>
 <p>a. Preparation for the realization of our software.</p>
 <p>b. Help us to split the tasks of the implementation between team members.</p>
 <p>c. Checking correctness of software design..</p>
