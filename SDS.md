@@ -14,8 +14,7 @@
 |5|watch a recipe |every one can watch a recipe |low|
 |5|watch a top recipes |every one can watch the most seen recipes |low|
 |6|watch my recipe |user can watch all recipes that he added |low|
-|7|search recipe |every one can search recipe |low|
-|8|offers to improve  |every one can send offers to improve to web site |low|
+|7|offers to improve  |every one can send offers to improve to web site |low|
 
 
 
