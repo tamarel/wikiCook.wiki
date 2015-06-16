@@ -84,7 +84,7 @@
 <p>Advertising of companies that provide products recipes, based on the design on this page, the spaces of the site, according to this page is provided priority to this requirement, in addition to table uml there is a demand and use this functionality.</p>
 <br></br>
 ##7.Risks Management
-|**number**|**Risk**  |**Level of effect**               | **Probability**                |**Avoidance steps**|         
+|number|Risk|Level of effect|Probability|Avoidance steps|         
 | ----- | ------------ | ------------------------------ | ------------------------------- | ----------------- |
 |1|Low security level|high|Medium|use googel login|
 |2|add photo to recipe |user can upload picture to recipe       |low|||
