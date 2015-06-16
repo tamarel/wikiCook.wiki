@@ -36,21 +36,35 @@
 <figure><img src="http://www.israup.net/images/b984614ee67fffa6a70133394783d27c.PNG" alt="image"></figure>  
  </p>
 <p>user -  can use  wiki-cook web side with corrent fetchers:
--watch recipes- 
+<br></br>
+-watch recipes-
+<br></br> 
 -write complaint-
--watch and rate recipe- 
+<br></br>
+-watch and rate recipe-
+<br></br> 
 -watch most seen recipes -
+<br></br>
 </p>
 <p>Registered User -  can use  wiki-cook web side with user fetchers In addition also this  fetchers:
--add recipe- 
+<br></br>
+-add recipe-
+<br></br> 
 -watch simulation-
--add photo- 
+<br></br>
+-add photo-
+<br></br> 
 -recipe By User page-
+<br></br>
 </p>
 <p>Data store -  fetchers:
--culc rate- 
+<br></br>
+-culc rate-
+<br></br> 
 -culc most seen recipes-
--save recipe- 
+<br></br>
+-save recipe-
+<br></br> 
 -delete recipe-
 </p>
 <br></br>
