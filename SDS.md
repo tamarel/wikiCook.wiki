@@ -16,8 +16,8 @@
 <p></p>
 |**number**|**ability**  |**description**               | **Risks**                            |         
 | ----- | ------------ | ------------------------------ | ------------------------------------ | 
-|1|Google login        |only user can add recipes               |high|
-|2|Add photo to recipe |user can upload picture to recipe       |low|
+|1|Google login        | Registered only user can add recipes               |high|
+|2|Add photo to recipe |Registered user can upload picture to recipe       |low|
 |3|Add simulator to recipe |user can add steps to recipe to simulate it.|low|
 |4|Rate a recipe |user can Rate a recipe after use|low|
 |5|Watch a recipe |every one can watch a recipe |low|
