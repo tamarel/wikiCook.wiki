@@ -8,9 +8,9 @@
 <p>a. Preparation for the realization of our software.</p>
 <p>b. Help us to split the tasks of the implementation between team members.</p>
 <p>c. Checking correctness of software design..</p>
-<br></br>
 
-####   Capabilities
+
+##   Capabilities
 
 <p></p>
 |**number**|**ability**  |**description**               | **Risks**                            |         
@@ -25,19 +25,19 @@
 |7|offers to improve  |every one can send offers to improve to web site |low|
 
 
-<br></br>
+
 ## 2. Deployment Diagrams
 <p>
 <figure><img src="http://www.israup.net/images/937caaba1e8075a97b1aae1cedd8d4ba.PNG" alt="image"></figure>  
  </p>
 <p>wiki-cook  work with python web and google data store to save the data, using google API service especially for the registration and works on devices that own browser.</p>
 
-<br></br>
+
 ## 3. CRC Cards & Class/Object
 <p>
 <figure><img src="http://www.israup.net/images/b984614ee67fffa6a70133394783d27c.PNG" alt="image"></figure>  
  </p>
-<p>user -  can use  wiki-cook web side with corrent fetchers:
+user -  can use  wiki-cook web side with corrent fetchers:
 <br></br>
 -watch recipes-
 <br></br> 
@@ -47,7 +47,7 @@
 <br></br> 
 -watch most seen recipes -
 <br></br>
-<p>Registered User -  can use  wiki-cook web side with user fetchers In addition also this  fetchers:
+Registered User -  can use  wiki-cook web side with user fetchers In addition also this  fetchers:
 <br></br>
 -add recipe-
 <br></br> 
@@ -57,7 +57,7 @@
 <br></br> 
 -recipe By User page-
 <br></br>
-<p>Data store -  fetchers:
+Data store -  fetchers:
 <br></br>
 -culc rate-
 <br></br> 
@@ -66,12 +66,11 @@
 -save recipe-
 <br></br> 
 -delete recipe-
-</p>
 <br></br>
 
 ## 4. Sequence Diagrams
 <figure><img src="http://srv1.jpg.co.il/9/557dda5ea959e.png" alt="image"></figure>  
- </p>
+
 
 
 <br></br>
