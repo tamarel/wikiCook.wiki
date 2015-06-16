@@ -21,33 +21,33 @@
 |7|offers to improve  |every one can send offers to improve to web site |low|
 
 
-
+<br></br>
 ## 2. Deployment Diagrams
 <p>
 <figure><img src="http://srv2.jpg.co.il/2/557dd32ddf54c.png" alt="image"></figure>  
  </p>
 
-
+<br></br>
 ## 3. CRC Cards & Class/Object
 <p>
 <figure><img src="http://srv1.jpg.co.il/8/557dd64ee20fa.png" alt="image"></figure>  
  </p>
 
-
+<br></br>
 ## 4. Sequence Diagrams
 <figure><img src="http://srv1.jpg.co.il/9/557dda5ea959e.png" alt="image"></figure>  
  </p>
 
 
-
+<br></br>
 ## 5. Persistence
 <p>The data will be saved in the Data store provided by Google App Engine, there will be a table that keeps Recipes: </p>According to these tables will be provided simulation data, and preparation of the recipe.</p>
 <p>Table keeps the names of subscribers: by this table, we can see who ranks recipe.</p>
 <p>2 Tables that their relationship is that the recipes stored in Table 1 will be able to rank customers stored in Table 2.</p>
-
+<br></br>
 ## 6. Non-Functional Requirements
 <p>Advertising of companies that provide products recipes, based on the design on this page, the spaces of the site, according to this page is provided priority to this requirement, in addition to table uml there is a demand and use this functionality.</p>
-
+<br></br>
 ##7.Risks Management
 |**number**|**Risk**  |**Level of effect**               | **Probability**                |**Avoidance steps**|         
 | ----- | ------------ | ------------------------------ | ------------------------------- | ----------------- |
