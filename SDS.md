@@ -105,3 +105,4 @@ Data store -  fetchers:
 |1|Low security level|high|Medium|use googel login|
 |2|Unstable web service|Low|Low	|Software testing and exceptions handling|
 |3|edit ader user recipes |Low|Low|Software testing and exceptions handling|
+|4|Lack of time for complete|High|High|Split the work between the members|
