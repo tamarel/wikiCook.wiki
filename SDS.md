@@ -39,8 +39,7 @@ Sequence Diagrams - this diagram describe the process and explain how the system
 |8|Watch a top recipes |Simple user(everyone) can watch the most seen recipes |Low|
 |9|Watch my recipe |User can watch the recipes he added |Low|
 |10|Delete my recipes |User can delete the recipes he added |Low|
-|11|Adveristing  |Companies can send us their logo to post them |Low|
-|12|Offers to improve  |Simple user(everyone) can send offers to improve to web site |Low|
+|11|Offers to improve  |Simple user(everyone) can send offers to improve to web site |Low|
 
 
 <br></br>
@@ -84,14 +83,18 @@ Sequence Diagrams - this diagram describe the process and explain how the system
 
 <br></br>
 ## 5. Persistence
-<p>The data will be saved in the Data store provided by Google App Engine, there will be a table that keeps Recipes: </p>According to these tables will be provided simulation data, and preparation of the recipe.</p>
-<p>Table keeps the names of subscribers: by this table, we can see who ranks recipe.</p>
-<p>2 Tables that their relationship is that the recipes stored in Table 1 will be able to rank customers stored in Table 2.</p>
+<p>The data will be saved in the Data store provided by Google App Engine, there will be a table that keeps Recipes: </p>According to these table we will provide the simulation data, and preparation of the recipe.</p>
+<p>Table keeps the names of subscribers: by this table, we can know who upload recipe and its data.</p>
+
 <br></br>
 ## 6. Non-Functional Requirements
-<p>Advertising of companies that provide products recipes, based on the design on this page, the spaces of the site, according to this page is provided priority to this requirement, in addition to table uml there is a demand and use this functionality.</p>
-<br></br>
-##7.Risks Management
+* Execution enviornment: python- google app engine, css and html files.
+* Security: every user can watch only in his personal page, and the relevant his database.
+* Compatibility: internet applications from any browser. 
+* Performance: simple interface with high performances. 
+
+<br>
+## 7.Risks Management
 |number|Risk|Level of effect|Probability|Avoidance steps|         
 | ----- | ------------ | ------------------------------ | ------------------------------- | ----------------- |
 |1|Low security level|high|Medium|use google login|
