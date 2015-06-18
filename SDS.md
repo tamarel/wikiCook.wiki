@@ -2,28 +2,45 @@
 # SDS
 
 
-##  Main Page
+##  1.Main Page
 <p>According to the use cases and the user stories we described on the SRS page before, we'll build a guideline scheme for our project.<p>
-<p>the main page  will describe the structure of the project,.
-<p> the main goal of design page are: </p>
-<p>a. Preparation for the realization of our software.</p>
-<p>b. Help us to split the tasks of the implementation between team members.</p>
-<p>c. Checking correctness of software design..</p>
+<p>This Document will describe our patterns of system architecture.</p>
+<p>External services - taking information and secondary access. 
+<p>Distribution departments - bulid simple relationships as possible between departments and connect between our layers : database, logic, users, interface gui.</p>
+<p> The goal of design page are: </p>
+* <p>Preparation for the realization of our software.</p>
+* <p>Help us to split the tasks of the implementation between team members.</p>
+* <p>Checking correctness of software design..</p>
+* <p>Save coding cumbersome</p>
+* <p>Realizing preparation clearly code</p>
+* <p>Focus on the developments we should think about in advance, before we start coding.</p>
 
+This document contain 3 diagrams:
+
+Deployment Diagram - this diagram describe the hardware with software components in the system and the interface between them.
+
+CRC Cards & Class/Object Diagrams -
+this department diagram describes the structure of the system by showing its departments, their properties and relationships between departments. The diagram describing the departments and their responsibilities and also show the connections between them.
+
+Sequence Diagrams - this diagram describe the process and explain how the system and its components perform this process.
 
 ##   Capabilities
 
 <p></p>
-|**number**|**ability**  |**description**               | **Risks**                            |         
+||**Main ability**  |**Description**               | **Risks**                            |         
 | ----- | ------------ | ------------------------------ | ------------------------------------ | 
-|1|Google login        | Registered only user can add recipes               |high|
-|2|Add photo to recipe |Registered user can upload picture to recipe       |low|
-|3|Add simulator to recipe |user can add steps to recipe to simulate it.|low|
-|4|Rate a recipe |user can Rate a recipe after use|low|
-|5|Watch a recipe |every one can watch a recipe |low|
-|5|Watch a top recipes |every one can watch the most seen recipes |low|
-|6|Watch my recipe |user can watch all recipes that he added |low|
-|7|Offers to improve  |every one can send offers to improve to web site |low|
+|1|Watch recipes        | Simple user(everyone) can watch recipes               |Low|
+|2|Google login        | Registered users can connect and enjoy all features in the site               |High|
+|3|Google logout        | Registered users can logout when they want               |High|
+|4|Upload recipe        | Registered users can upload their own recipe               |Low|
+|5|Add photo to recipe |Registered user can upload picture to recipe       |Low|
+|6|Add simulator to recipe |Registered user can add steps to recipe to simulate it.|Low|
+|7|Rate a recipe |User can rate a recipe after use|Low|
+|8|Watch a top recipes |Simple user(everyone) can watch the most seen recipes |Low|
+|9|Watch my recipe |User can watch the recipes he added |Low|
+|10|Delete my recipes |User can delete the recipes he added |Low|
+|11|Adveristing  |Companies can send us their logo to post them |Low|
+|12|Offers to improve  |Simple user(everyone) can send offers to improve to web site |Low|
 
 
 <br></br>
