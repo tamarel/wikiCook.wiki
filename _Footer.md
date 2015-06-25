@@ -1,3 +1,4 @@
+
 ## our team value:
 ***
 We worked according to specific values , that includes : Collaboration, Divide the work and Responsibility
@@ -10,6 +11,7 @@ for example: our most complicated and difficult feature is the simulator, we dec
 * **Responsibility** : each member was responsible for the task he received, and should make it done in the allotted time, and if there was a problem, the member that responsible for it should to care to fix it.
 
 
+
 ## Development Iterations:
 ***
 Dividing the project into iterations helped us alot: 
@@ -17,6 +19,9 @@ Dividing the project into iterations helped us alot:
 * we focus on Specific iteration and because of this we could achieve the goals of the iteration at the time
 
 in the first iteration we not calculated good enough the length time for this Specific iteration but we learned of it for the next iterations.
+
+
+
 
 ## Reflection on our project
 ***
