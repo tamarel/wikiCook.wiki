@@ -1,3 +1,11 @@
+## Iteration 4 Summary
+***
+
+
+## Updated project documents
+***
+
+
 
 ## our team value:
 ***
@@ -79,3 +87,8 @@ we think one of the big differences between this course to other courses is the 
 * we had to show the progress of the project throughout the development stages, and see if the customer satisfied, if he wasn't we should have to change the product according to client requirements.
 
 * during the project we needed to be able to add features according to client's wishes
+
+## Future plans for our project
+***
+
+At the moment we do not have plans to continue the development of the project.
