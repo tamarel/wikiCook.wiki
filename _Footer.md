@@ -1,10 +1,11 @@
 ## Iteration 4 Summary
 ***
 
+### **[Iteration 4](https://github.com/tamarel/wikiCook/wiki/Iteration-4)**
 
 ## Updated project documents
 ***
-
+**[update SRS](https://docs.google.com/document/d/1yv4SZvwVO6jdpuTyd7Z07OcgOvbF9dKND14b_zEq_Vo/edit)** -  we added the client survey , the client insisted that the connection to the site will not be necessary, and unregistered user can view the site and recipes
 
 
 ## our team value:
