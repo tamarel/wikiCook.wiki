@@ -39,7 +39,8 @@ Sequence Diagrams - this diagram describe the process and explain how the system
 |8|Watch a top recipes |Simple user(everyone) can watch the most seen recipes |Low|
 |9|Watch my recipe |User can watch the recipes he added |Low|
 |10|Delete my recipes |User can delete the recipes he added |Low|
-|11|Offers to improve  |Simple user(everyone) can send offers to improve to web site |Low|
+|11|edit my recipes |User can edit the recipes he added |Low|
+|12|Offers to improve  |Simple user(everyone) can send offers to improve to web site |Low|
 
 
 <br></br>
