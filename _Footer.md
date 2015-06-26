@@ -66,3 +66,16 @@ The tools that help us mostly they gitter chat and github.
 * as noted before, about github thanks to him we are synchronized with each other and it saved us a lot of time.
 
 * about gitter chat - this is a tool that helped us a lot during the project, many times we got stuck because of bug and we could not move forward because of him, many times we had to do something and we did not know exactly how to do it , all those times we were assisted in gitter chat  and you helped us in a very efficient and quick way, thanks to this we have also learned how to make those things that we got stuck on them and also we could continue to advance in the project.
+
+## Working with client
+***
+
+we think one of the big differences between this course to other courses is the fact that this project was conducted with the client requirements and expectations.
+
+* it gives us a different perspective on how projects are conducted in the labor market.
+
+* thanks to this form of learning we experienced as close to the real thing and we had to to deal with the demands of product quality and deadlines.
+
+* we had to show the progress of the project throughout the development stages, and see if the customer satisfied, if he wasn't we should have to change the product according to client requirements.
+
+* during the project we needed to be able to add features according to client's wishes
