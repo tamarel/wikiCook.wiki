@@ -39,7 +39,7 @@ it helped us to understand how the project will be, How to implement it, which t
 so thanks to analysis and thinking on project design at first, it helped us figure out where to start and how to move on, where to invest the most time and effort.
 during the project takes a lot longer to change things so the initial thought and analysis  is important and save a lot of time in the future.
 
-3. **Work and use in github** - this is very powerful and helpful tool, its caused to work to be easier.
+3. **Work and use in git** - this is very powerful and helpful tool, its caused to work to be easier.
 at the beginnig of the course we did not know how to use it, and because of it, it caused us a lot of problems, we weren't in Synchronized with each other , we did double work and when we learn how to use gituhb all this problem disappear and we have gotten more Synchronized each other, its help us a lot during the project.
 
 
@@ -62,8 +62,8 @@ during the project we had to face many challenges - new technologies, programmin
 ## Auxiliary tool
 ***
 
-The tools that help us mostly they gitter chat and github.
-* as noted before, about github thanks to him we are synchronized with each other and it saved us a lot of time.
+The tools that help us mostly they gitter chat and git.
+* as noted before, about git thanks to him we are synchronized with each other and it saved us a lot of time.
 
 * about gitter chat - this is a tool that helped us a lot during the project, many times we got stuck because of bug and we could not move forward because of him, many times we had to do something and we did not know exactly how to do it , all those times we were assisted in gitter chat  and you helped us in a very efficient and quick way, thanks to this we have also learned how to make those things that we got stuck on them and also we could continue to advance in the project.
 
