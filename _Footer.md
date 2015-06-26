@@ -41,3 +41,20 @@ our design ability learned mostly from lectures and tutorials in this course.
 it helped us to understand how the project will be, How to implement it, which tools we use and think about possible problems that can arise during the project.
 so thanks to analysis and thinking on project design at first, it helped us figure out where to start and how to move on, where to invest the most time and effort.
 during the project takes a lot longer to change things so the initial thought and analysis  is important and save a lot of time in the future.
+
+
+## Dealing with challenges
+***
+during the project we had to face many challenges - new technologies, programming languages are not met so far, Project size, teamwork, Working with project client, the project design from the beginning.
+
+* **new technologies** - we need to learn new tools like google app engine and gituhb, these necessary tools to continue the project.
+
+* **programming languages** - we need to learn new programming languages like python and javascript and learn how they connect with each other and with html pages.
+
+* **Project size** - for the first time during our studies we had to face one big and complex project, Therefore we need to learn and adapt to different way to work.
+
+* **teamwork** - during our studies we worked mainly alone and occasionally in pairs, but this project were a large group on one project and to succeed in the project and to obtain his goals we had to learn how to function because it is very different from self work.
+
+* **Working with project client** - during the project we had to deal with a real client requirements and do things the way he wants and see fit
+
+* **project design from the beginning** - due to the complexity and size of the project, we must think and plan the stages of the project from the beginning , How will the project look, the requirements and the goals of the project, where to start and where to move on, where to devote more time and where less etc.
