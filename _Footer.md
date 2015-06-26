@@ -5,7 +5,10 @@
 
 ## Updated project documents
 ***
-**[update SRS](https://docs.google.com/document/d/1yv4SZvwVO6jdpuTyd7Z07OcgOvbF9dKND14b_zEq_Vo/edit)** -  we added the client survey , the client insisted that the connection to the site will not be necessary, and unregistered user can view the site and recipes
+* **[update SRS](https://docs.google.com/document/d/1yv4SZvwVO6jdpuTyd7Z07OcgOvbF9dKND14b_zEq_Vo/edit)** -  we added the client survey , the client insisted that the connection to the site will not be necessary, and unregistered user can view the site and recipes.
+
+* **[update SDS](https://github.com/tamarel/wikiCook/wiki/SDS)** - we added the feature "watch my recipe", any user can watch his recipes he upload to the site, in addition we have added the option to edit a recipe, therefore any user can edit his recipes he upload to the site
+
 
 
 ## our team value:
