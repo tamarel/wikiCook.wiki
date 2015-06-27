@@ -97,3 +97,11 @@ we think one of the big differences between this course to other courses is the 
 
 At the moment we do not have plans to continue the development of the project.
 
+## General comments on the course
+***
+
+* in our opinion this course is different and unique, he gives us an overview and understanding how the labor market works.
+
+* we learned how to use important tools and useful technologies such as gituhb, google app engine, gitter, etc.
+
+* we think that an important part of this course was to work with client with requirements and we have to deal with punctuality
