@@ -39,5 +39,5 @@ Our vision is to bring people that wants to cook easily as possible and to help 
 
 <h2>wiki-cook web site</h2>
 <ul>
-<li><a href="https://wiki-cook.appspot.com">wiki-cook</a></li>
+<li><a href="https://wi-ki1.appspot.com">wiki-cook</a></li>
 </ul>
