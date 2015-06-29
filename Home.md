@@ -31,7 +31,7 @@ Our vision is to bring people that wants to cook easily as possible and to help 
 <li><a href="https://github.com/tamarel/wikiCook/wiki/SDS">SDS</a></li>
 <li><a href="https://github.com/tamarel/wikiCook/wiki/Iteration-0-ZFR">Iteration-0-ZFR</a></li>
 <li><a href="https://github.com/tamarel/wikiCook/wiki/Iteration-1-MVP">Iteration-1-MVP</a></li>
-<li><a href="https://github.com/tamarel/wikiCook/wiki/Iteration-2">iteration 2</a></li>
+<li><a href="https://github.com/tamarel/wikiCook/wiki/Iteration-2---(Logic-and-desgin)">iteration 2</a></li>
 <li><a href="https://github.com/tamarel/wikiCook/wiki/Iteration-3">iteration 3</a></li>
 <li><a href="https://github.com/tamarel/wikiCook/wiki/Iteration-4">iteration 4</a></li>
 </ul>
