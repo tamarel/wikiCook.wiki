@@ -106,7 +106,8 @@ we think one of the big differences between this course to other courses is the 
 ## Future plans for our project
 ***
 
-At the moment we do not have plans to continue the development of the project.
+we plan to continue with the site, we want to improve the site and add additional features for example: develop application that support the site, full support in hebrew, product advertising, etc.
+
 
 ## General comments on the course
 ***
