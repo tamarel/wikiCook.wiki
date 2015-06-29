@@ -25,6 +25,14 @@ We will complete the following tasks :
 #### Tasks Status
 - [Issues](https://github.com/tamarel/wikiCook/issues)
 - [Huboard](https://huboard.com/tamarel/wikiCook#/)
+<br>
+
+#### Team members
+Tamar eliyahu
+Assaf babani
+Omri sharvit
+Ofir cohen
+<br>
 
 ####Task Board before and after
 Task Board [before](http://up415.siz.co.il/up2/eniz30mnziwj.jpg) 
