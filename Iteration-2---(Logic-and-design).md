@@ -1,4 +1,4 @@
-#  iteration 2
+#  Iteration 2-(Logic and design)
 <br>
 
 ##Iteration Goal
