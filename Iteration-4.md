@@ -27,11 +27,11 @@ We will complete the following tasks :
 - [Huboard](https://huboard.com/tamarel/wikiCook#/)
 <br>
 
-#### Team members
-Tamar eliyahu
-Assaf babani
-Omri sharvit
-Ofir cohen
+### Team members
+* Tamar eliyahu
+* Assaf babani
+* Omri sharvit
+* Ofir cohen
 <br>
 
 ####Task Board before and after
